@@ -11,8 +11,9 @@ say so.
 
 ## Licence
 
-fms-sweep is free to use under its end user licence agreement, `EULA.md` in the zip. It isn't open source: please don't
-share, sell or change it without CadenceUX's written agreement. The security skill in the zip's `skill` folder is
-separate, under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+fms-sweep and its runner are released under
+[Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0), with
+permission on top for paid consulting. Use it, share it and change it, with credit to Darrin Southern, CadenceUX. Selling
+it isn't allowed. The security skill in it is CC BY 4.0. `LICENCE.md` in the zip says more.
 
 It gives you information only. It isn't a replacement for professional cybersecurity services.
